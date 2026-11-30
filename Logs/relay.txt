@@ -927,3 +927,6 @@
 [2026-11-30T16:23:05.424Z] [DEBUG] log Relay->Editor communication is unblocked
 [2026-11-30T16:23:05.424Z] [INFO] log Unity client connected with ID: editor-4368-frdgmq (relay 1.0.12-build.99)
 [2026-11-30T16:23:05.425Z] [INFO] connection.established clientId=editor-4368-frdgmq port=9001
+[2026-11-30T16:59:41.810Z] [INFO] log Shutdown request received from client editor-4368-frdgmq
+[2026-11-30T16:59:41.811Z] [INFO] log Unity client requested immediate shutdown - shutting down now, reason: Shutdown requested by client
+[2026-11-30T16:59:41.812Z] [INFO] log Shutdown: Initiating graceful shutdown: Shutdown requested by client
