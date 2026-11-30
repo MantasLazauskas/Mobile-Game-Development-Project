@@ -1,6 +1,7 @@
 ﻿using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using UnityEngine.SceneManagement;
 
 public class Game : MonoBehaviour
 {
@@ -201,10 +202,19 @@ public class Game : MonoBehaviour
         StartRun();
     }
 
-    public void QuitToMainMenu(string menuSceneName)
+    public void QuitToMainMenu()
     {
         Time.timeScale = 1f;
-        UnityEngine.SceneManagement.SceneManager.LoadScene(menuSceneName);
+
+        const int mainMenuBuildIndex = 0;
+
+        if (mainMenuBuildIndex >= SceneManager.sceneCountInBuildSettings)
+        {
+            Debug.LogError("The main menu scene is not included in the build settings.");
+            return;
+        }
+
+        SceneManager.LoadScene(mainMenuBuildIndex);
     }
 
     void StartRun()
