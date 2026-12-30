@@ -804,3 +804,6 @@
 [2026-11-25T17:32:59.111Z] [INFO] log Unity MCP Relay server started | Port: 9002 | Endpoints: /mcp/start-server, /mcp/stop-server, /mcp/server-status, /mcp/call-tool
 [2026-11-25T17:32:59.189Z] [INFO] log Unity client connected with ID: editor-24136-x2zb5b (relay 1.0.12-build.99)
 [2026-11-25T17:32:59.190Z] [INFO] connection.established clientId=editor-24136-x2zb5b port=9001
+[2026-11-25T17:40:43.240Z] [INFO] log Shutdown request received from client editor-24136-x2zb5b
+[2026-11-25T17:40:43.241Z] [INFO] log Unity client requested immediate shutdown - shutting down now, reason: Shutdown requested by client
+[2026-11-25T17:40:43.242Z] [INFO] log Shutdown: Initiating graceful shutdown: Shutdown requested by client
